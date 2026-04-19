@@ -66,3 +66,4 @@ while true; do
   fi
 done# track user games
 # validate integer input
+# update best game
