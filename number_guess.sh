@@ -64,4 +64,4 @@ while true; do
 
     break
   fi
-done
+done# track user games
