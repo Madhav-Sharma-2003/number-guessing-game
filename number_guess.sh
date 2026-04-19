@@ -65,3 +65,4 @@ while true; do
     break
   fi
 done# track user games
+# validate integer input
