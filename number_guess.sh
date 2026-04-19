@@ -64,6 +64,8 @@ while true; do
 
     break
   fi
-done# track user games
+done
+# track user games
 # validate integer input
 # update best game
+# finalize script
